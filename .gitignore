@@ -1,0 +1,5 @@
+.env
+kaggle-spotify12m/
+kaggle-user-dataset/
+__pycache__/
+*.log
